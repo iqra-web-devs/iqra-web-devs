@@ -1,16 +1,34 @@
-## Hi there 👋
+Hi, I'm Iqra Zafar! 👋
 
-<!--
-**iqra-web-devs/iqra-web-devs** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Oracle APEX, SQL & Web Developer
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm an aspiring developer interested in building responsive websites, working with databases, and creating useful digital solutions. I enjoy learning new technologies and improving my development skills.
+
+🛠️ Skills & Technologies
+
+- HTML
+- CSS
+- JavaScript
+- SQL
+- Oracle APEX
+- Web Development
+
+🚀 My Portfolio
+
+Explore my personal portfolio and projects:
+
+"🌐 Visit My Portfolio" https://iqra-web-devs.github.io/Iqra_Portfolio-/
+
+🤝 Connect With Me
+
+"💼 LinkedIn Profile" https://www.linkedin.com/in/iqra-zafar-06b534382/
+
+🎯 Career Goal
+
+Continuously learning, building projects, and growing as a Web Developer.
+
+Thanks for visiting my profile! ⭐
+
+
