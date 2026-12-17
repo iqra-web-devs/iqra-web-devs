@@ -25,6 +25,10 @@ Explore my personal portfolio and projects:
 
 [💼 LinkedIn Profile](https://www.linkedin.com/in/iqra-zafar-06b534382/)
 
+🚀 My Projects
+
+Currently learning Python, Django, and Web Development. Excited to build and share my projects soon!
+
 🎯 Career Goal
 
 Continuously learning, building projects, and growing as a Web Developer.
