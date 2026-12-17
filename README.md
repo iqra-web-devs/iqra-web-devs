@@ -19,11 +19,11 @@ I'm an aspiring developer interested in building responsive websites, working wi
 
 Explore my personal portfolio and projects:
 
-"🌐 Visit My Portfolio" https://iqra-web-devs.github.io/Iqra_Portfolio-/
+[🌐 Visit My Portfolio](https://iqra-web-devs.github.io/Iqra_Portfolio-/)
 
 🤝 Connect With Me
 
-"💼 LinkedIn Profile" https://www.linkedin.com/in/iqra-zafar-06b534382/
+[💼 LinkedIn Profile](https://www.linkedin.com/in/iqra-zafar-06b534382/)
 
 🎯 Career Goal
 
